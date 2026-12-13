@@ -1,0 +1,17 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Ignore intermediate data
+data/raw/
+data/bronze/
+data/silver/
+
+# Keep Gold analytics for dashboard deployment
+data/gold/*
+!data/gold/*.parquet
+app_backup.py

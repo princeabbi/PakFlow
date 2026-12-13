@@ -1,0 +1,6 @@
+pandas
+pyarrow
+requests
+pytest
+python-dotenv
+streamlit
